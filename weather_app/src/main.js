@@ -20,6 +20,7 @@ async function getCoordinates(cityText){
     return null;
   }
   return data.results[0];
+
 }
 // we get the weather using the cordinates 
 async function getWeather (latitude, longitude){
@@ -36,5 +37,26 @@ async function getWeather (latitude, longitude){
   return data.current
 
 }
+
+// search button will join the two async function 
+search.addEventListener("click", async function(){
+  const cityText = city.value.trim();
+  if (cityText ===""){
+    mess.textContent="Please enter a city";
+    return;
+  }
+  mess.textContent="";
+  const place = await getCoordinates(cityText);
+  if (place === null){
+    mess.textContent="City not found"
+    return;
+  }
+  // shows the weather on the page 
+  const weather = await getWeather (place.latitude, place.longitude);
+  cityName.textContent= place.name + " ," + place.country;
+  temp.textContent = "Temperature: " + weather.temperature_2m + " ℃";
+  wind.textContent= "Wind: " + weather.wind_speed_10m + " km/h";
+
+})
 
 console.log("testing developer");
