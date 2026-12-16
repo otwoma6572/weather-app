@@ -64,6 +64,12 @@ search.addEventListener("click", async function(){
   wind.textContent="";
 }
 
-})
+});
+// by pressing enter it still works 
+city.addEventListener ("keydown", function (event){
+  if (event.key=== "Enter"){
+    search.click();
+  }
+});
 
 console.log("testing developer");
