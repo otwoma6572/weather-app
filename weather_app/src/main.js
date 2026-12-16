@@ -46,6 +46,7 @@ search.addEventListener("click", async function(){
     return;
   }
   mess.textContent="";
+  try {
   const place = await getCoordinates(cityText);
   if (place === null){
     mess.textContent="City not found"
@@ -56,6 +57,12 @@ search.addEventListener("click", async function(){
   cityName.textContent= place.name + " ," + place.country;
   temp.textContent = "Temperature: " + weather.temperature_2m + " ℃";
   wind.textContent= "Wind: " + weather.wind_speed_10m + " km/h";
+}catch (error){
+  mess.textContent="Could not get weather. Check on intenet and try again";
+  cityName.textContent=""
+  temp.textContent=""
+  wind.textContent=""
+}
 
 })
 
