@@ -29,9 +29,9 @@ async function getWeather (latitude, longitude){
   latitude+
   "&longitude="+
   longitude+
-  "&current=temperature_2m, wind_speed_10m";
+  "&current=temperature_2m,wind_speed_10m";
 
-  const response = await fetch (url);
+  const response = await fetch(url);
   const data = await response.json();
 
   return data.current
@@ -41,7 +41,7 @@ async function getWeather (latitude, longitude){
 // search button will join the two async function 
 search.addEventListener("click", async function(){
   const cityText = city.value.trim();
-  if (cityText ===""){
+  if (cityText === ""){
     mess.textContent="Please enter a city";
     return;
   }
@@ -59,9 +59,9 @@ search.addEventListener("click", async function(){
   wind.textContent= "Wind: " + weather.wind_speed_10m + " km/h";
 }catch (error){
   mess.textContent="Could not get weather. Check on intenet and try again";
-  cityName.textContent=""
-  temp.textContent=""
-  wind.textContent=""
+  cityName.textContent="";
+  temp.textContent="";
+  wind.textContent="";
 }
 
 })
