@@ -139,6 +139,7 @@ button:hover{
   padding: 1rem;
   font-size: 20pt;
   animation: fadeSlideUp 0.8s ease-out;
+  color: black;
 }
 
 @keyframes fadeSlideUp {
@@ -151,53 +152,3 @@ button:hover{
     transform: translateY(0);
   }
 }
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-/* 
-
-body {
-  font-family: 'Inter', system-ui, -apple-system, sans-serif;
-  line-height: 50px;
-  font-size: 16px;
-  color: #fff;  Changed from #777 for better contrast 
-  
-  min-height: 100vh;  Covers the full screen height 
-  
-   Adds a dark tint over the image so text is easy to read 
-  background-image: linear-gradient(rgba(0, 0, 0, 0.4), rgba(0, 0, 0, 0.4)), url(/images/back2.jpg);
-  
-  background-size: cover;  Scales the image to fit the screen nicely 
-  background-position: center;  Centers the image 
-  background-repeat: no-repeat;
-  background-attachment: fixed; Keeps the background from scrolling weirdly 
-}
- */
-
- /*
-COLORS:
-
-Light green: #7ed56f
-Medium green: #55c57a
-Dark green: #28b485
-
-*/
