@@ -5,7 +5,7 @@
 }
 body{
   font-family: 'Inter', system-ui, -apple-system , sans-serif;
-  line-height: 50px;
+  /* line-height: 50px; */
   font-size: 16px;
   color: red;
   height: 100vh;
@@ -21,19 +21,21 @@ body{
   background-size: cover;
   background-position: center;
   background-attachment: fixed;
-  clip-path: polygon(0 0, 100% 0, 100% 75%,0 100%);
+  clip-path: polygon(0 0, 100% 0, 100% 85%,0 100%);
 }
 .main1{
   display: flex;
   gap: 3%;
   justify-content: center;
   padding: 15pt;
+  line-height: 45px;
 }
 .head1{
   padding: 10pt;
   display: grid;
   place-content: center;
   color: #fff;
+  line-height: 50px;
 }
 .clear{
   display: flex;
@@ -51,6 +53,7 @@ input{
   flex: 1;
   min-width: 0;
   border-radius: 10pt;
+  text-align: center;
 }
 button{
   background-color: #1e88e5;
@@ -103,6 +106,31 @@ button:hover{
     opacity: 100%;
     transform: translate(0);
   }
+}
+.display{
+  background-color: rgba(255, 255, 255, 0.45);
+  display: grid;
+  place-content: center;
+  padding: 10pt 30pt;
+  margin: 10%;
+  border-radius: 50pt;
+  line-height: 30px;
+  font-weight: bold;
+}
+#cityName{
+  color: #0b2545;
+  font-size: 27pt;
+}
+#temp ,
+#wind{
+  color: #1b3a5f;
+  font-size: 20pt;
+  font-weight: bold;
+}
+#mess{
+  color: #c62828;
+  font-size: 21pt;
+  font-weight: bold;
 }
 
 
