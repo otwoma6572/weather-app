@@ -8,10 +8,61 @@ body{
   line-height: 50px;
   font-size: 16px;
   color: #777;
+  height: 100vh;
+  background-image: url(/images/bcg.jpg);
+  background-repeat: no-repeat;
+  background-size: cover;
+  background-position: center;
+  background-attachment: fixed;
 }
 .main{
-  height: 95vh;
-  background-image: url(/images/bcg.jpg);
+  height: 90vh;
+  left: 40%;
+  top: 50%;
+  background-image: url(/images/back2.jpg);
   background-size: cover;
-  background-position: top;
+  background-position: center;
+  background-attachment: fixed;
+  clip-path: polygon(0 0, 100% 0, 100% 75%,0 100%);
 }
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+/* 
+
+body {
+  font-family: 'Inter', system-ui, -apple-system, sans-serif;
+  line-height: 50px;
+  font-size: 16px;
+  color: #fff;  Changed from #777 for better contrast 
+  
+  min-height: 100vh;  Covers the full screen height 
+  
+   Adds a dark tint over the image so text is easy to read 
+  background-image: linear-gradient(rgba(0, 0, 0, 0.4), rgba(0, 0, 0, 0.4)), url(/images/back2.jpg);
+  
+  background-size: cover;  Scales the image to fit the screen nicely 
+  background-position: center;  Centers the image 
+  background-repeat: no-repeat;
+  background-attachment: fixed; Keeps the background from scrolling weirdly 
+}
+ */
