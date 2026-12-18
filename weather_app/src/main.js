@@ -75,4 +75,13 @@ city.addEventListener ("keydown", function (event){
     search.click();
   }
 });
+// clear button 
+clear.addEventListener("click", function(){
+  cityName.textContent="";
+  temp.textContent="";
+  wind.textContent="";
+  mess.textContent="";
+  city.value="";
+
+})
 
