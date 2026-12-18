@@ -37,7 +37,7 @@ body{
   display: grid;
   place-content: center;
   color: #fff;
-  line-height: 50px;
+  line-height: 45px;
 }
 .clear{
   display: flex;
@@ -133,6 +133,23 @@ button:hover{
   color: #c62828;
   font-size: 21pt;
   font-weight: bold;
+}
+.site-footer {
+  text-align: center;
+  padding: 1rem;
+  font-size: 20pt;
+  animation: fadeSlideUp 0.8s ease-out;
+}
+
+@keyframes fadeSlideUp {
+  from {
+    opacity: 0;
+    transform: translateY(15px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
 }
 
 

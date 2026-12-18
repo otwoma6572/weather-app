@@ -87,3 +87,11 @@ clear.addEventListener("click", function(){
   city.value="";
   document.getElementById("search-timestamp").textContent = "";
 })
+
+function updateClock() {
+  const now = new Date();
+  document.getElementById("live-clock").textContent = now.toLocaleTimeString();
+}
+
+updateClock();
+setInterval(updateClock, 1000);
