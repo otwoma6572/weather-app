@@ -7,7 +7,7 @@ body{
   font-family: 'Inter', system-ui, -apple-system , sans-serif;
   line-height: 50px;
   font-size: 16px;
-  color: #777;
+  color: red;
   height: 100vh;
   background-image: url(/images/bcg.jpg);
   background-repeat: no-repeat;
@@ -17,20 +17,55 @@ body{
 }
 .main{
   height: 90vh;
-  left: 40%;
-  top: 50%;
   background-image: url(/images/back2.jpg);
   background-size: cover;
   background-position: center;
   background-attachment: fixed;
   clip-path: polygon(0 0, 100% 0, 100% 75%,0 100%);
 }
+.main1{
+  display: flex;
+  gap: 3%;
+  justify-content: center;
+  padding: 15pt;
+}
 .head1{
   padding: 10pt;
   display: grid;
   place-content: center;
   color: #fff;
-  /* animation: headRight 5s ease-in 0s 7 ; */
+}
+.clear{
+  display: flex;
+  justify-content: center;
+}
+#clear{
+  border-radius: 20px;
+  height: 35pt;
+  width: 70pt;
+  font-size: 17pt;
+  font-weight: bold;
+}
+input{
+  font-size: 20pt;
+  flex: 1;
+  min-width: 0;
+  border-radius: 10pt;
+}
+button{
+  background-color: #1e88e5;
+  color: white;
+} 
+button:hover{
+  background-color:rgba(255, 255, 255, 0.45);
+  cursor: pointer;
+}
+#search{
+  flex: none;
+  border-radius: 10pt;
+  font-weight: bold;
+  width: 70pt;
+  font-size: 16pt;
 }
 .headMain{
   letter-spacing: 5px;
@@ -110,3 +145,12 @@ body {
   background-attachment: fixed; Keeps the background from scrolling weirdly 
 }
  */
+
+ /*
+COLORS:
+
+Light green: #7ed56f
+Medium green: #55c57a
+Dark green: #28b485
+
+*/
