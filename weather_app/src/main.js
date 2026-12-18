@@ -59,6 +59,9 @@ search.addEventListener("click", async function(){
   cityName.textContent= place.name + " ," + place.country;
   temp.textContent = "Temperature: " + weather.temperature_2m + " ℃";
   wind.textContent= "Wind: " + weather.wind_speed_10m + " km/h";
+  const now = new Date();
+  const formatted = `${now.toLocaleDateString()} at ${now.toLocaleTimeString()}`;
+  document.getElementById("search-timestamp").textContent = `Searched: ${formatted}`;
   clear.hidden=false; 
 }catch (error){
   mess.textContent="Could not get weather. Check on intenet and try again";
@@ -82,6 +85,5 @@ clear.addEventListener("click", function(){
   wind.textContent="";
   mess.textContent="";
   city.value="";
-
+  document.getElementById("search-timestamp").textContent = "";
 })
-
