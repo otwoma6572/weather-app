@@ -6,6 +6,7 @@ const cityName = document.getElementById("cityName");
 const temp = document.getElementById("temp");
 const wind = document.getElementById("wind");
 const mess = document.getElementById("mess");
+const clear = document.getElementById("clear");
 
 // this convert cityName to coordinates 
 async function getCoordinates(cityText){
@@ -57,6 +58,7 @@ search.addEventListener("click", async function(){
   cityName.textContent= place.name + " ," + place.country;
   temp.textContent = "Temperature: " + weather.temperature_2m + " ℃";
   wind.textContent= "Wind: " + weather.wind_speed_10m + " km/h";
+  clear.setHidden=false; /*tried my best */
 }catch (error){
   mess.textContent="Could not get weather. Check on intenet and try again";
   cityName.textContent="";
@@ -72,4 +74,3 @@ city.addEventListener ("keydown", function (event){
   }
 });
 
-console.log("testing developer");
