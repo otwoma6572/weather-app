@@ -51,6 +51,7 @@ search.addEventListener("click", async function(){
   const place = await getCoordinates(cityText);
   if (place === null){
     mess.textContent="City not found"
+    clear.hidden=false;
     return;
   }
   // shows the weather on the page 
@@ -58,12 +59,13 @@ search.addEventListener("click", async function(){
   cityName.textContent= place.name + " ," + place.country;
   temp.textContent = "Temperature: " + weather.temperature_2m + " ℃";
   wind.textContent= "Wind: " + weather.wind_speed_10m + " km/h";
-  clear.setHidden=false; /*tried my best */
+  clear.hidden=false; 
 }catch (error){
   mess.textContent="Could not get weather. Check on intenet and try again";
   cityName.textContent="";
   temp.textContent="";
   wind.textContent="";
+  clear.hidden=false;
 }
 
 });
